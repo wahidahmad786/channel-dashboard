@@ -205,6 +205,16 @@
    "schedule": "Roz Reel ~20:30 IST; long ambience Mon/Wed/Fri ~22:00 IST",
    "videos": [
     {
+     "date": "2026-12-21",
+     "title": "Ep2 — Hidden Rainforest Waterfall",
+     "type": "Reel/Short",
+     "views": null,
+     "links": {
+      "YouTube": "https://youtube.com/shorts/1V5xa3b0z9k",
+      "Facebook": "https://www.facebook.com/reel/2363796581111294/"
+     }
+    },
+    {
      "date": "2026-12-20",
      "title": "Ep1 — Snowfall Outside, Lantern Glow Inside",
      "type": "Reel/Short",
@@ -264,7 +274,7 @@
   },
   {
    "account": "Google AI Pro account 2",
-   "remaining": 870,
+   "remaining": 670,
    "reset": "2 Jan 2027"
   }
  ],
